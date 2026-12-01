@@ -1,5 +1,61 @@
 [
   {
+    "gridId": "2127520180196741534:0",
+    "tweetId": "2127520180196741534",
+    "mediaIndex": 0,
+    "mediaType": "video",
+    "thumbUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074.jpg?v=e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074",
+    "fullUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2127518370568286208/vid/avc1/1920x1076/4dsID_hLsSiaiNjc.mp4?v=c946a33f3f780e0fa9f4665adbe03a1ee2ae95d55dd67a1ea4e22d1a1bc46e2a",
+    "posterUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074.jpg?v=e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074",
+    "width": 1920,
+    "height": 1076,
+    "aspectRatio": 1.7843866171003717,
+    "imageRenditions": [
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074/renditions/v2/w240-1b08be6b7f8d7bee5f1f508e7402b2fbfc94d5986264260214bb3a0e49913d3f.avif?v=1b08be6b7f8d7bee5f1f508e7402b2fbfc94d5986264260214bb3a0e49913d3f",
+        "width": 240,
+        "height": 134,
+        "bytes": 4448,
+        "digest": "1b08be6b7f8d7bee5f1f508e7402b2fbfc94d5986264260214bb3a0e49913d3f",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074/renditions/v2/w320-e898b5ba0d9dba274de9a90393bde8249edcac5cb4714d8e6387c1bf3042a367.avif?v=e898b5ba0d9dba274de9a90393bde8249edcac5cb4714d8e6387c1bf3042a367",
+        "width": 320,
+        "height": 179,
+        "bytes": 7259,
+        "digest": "e898b5ba0d9dba274de9a90393bde8249edcac5cb4714d8e6387c1bf3042a367",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074/renditions/v2/w480-da908fe586c665e29b5678966174c027fe88ff570bb7e91837e97ddaf2078b9b.avif?v=da908fe586c665e29b5678966174c027fe88ff570bb7e91837e97ddaf2078b9b",
+        "width": 480,
+        "height": 269,
+        "bytes": 14433,
+        "digest": "da908fe586c665e29b5678966174c027fe88ff570bb7e91837e97ddaf2078b9b",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074/renditions/v2/w680-395d0a7d455ce9f01c17c6215c1d4df22949a5ee1624c0878f81f48b61bc13f1.avif?v=395d0a7d455ce9f01c17c6215c1d4df22949a5ee1624c0878f81f48b61bc13f1",
+        "width": 680,
+        "height": 381,
+        "bytes": 25566,
+        "digest": "395d0a7d455ce9f01c17c6215c1d4df22949a5ee1624c0878f81f48b61bc13f1",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127518370568286208/img/eCcFdy0X_zPkpGXi/objects/e8bbad001674f0fe7746376d0c270c190ea137a8d489be66a466bb6a69878074/renditions/v2/w1200-27e357f7ee44ab97cd7797053987f9979794bfe5a10e9970baa3ba5c91758bb6.avif?v=27e357f7ee44ab97cd7797053987f9979794bfe5a10e9970baa3ba5c91758bb6",
+        "width": 1200,
+        "height": 673,
+        "bytes": 65730,
+        "digest": "27e357f7ee44ab97cd7797053987f9979794bfe5a10e9970baa3ba5c91758bb6",
+        "contentType": "image/avif"
+      }
+    ],
+    "thumbhash": "WckFDIRBq2lZt4v0mowQYvjLZQ==",
+    "previewUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2127518370568286208/vid/avc1/1920x1076/4dsID_hLsSiaiNjc/preview.mp4"
+  },
+  {
     "gridId": "2127199510652698731:0",
     "tweetId": "2127199510652698731",
     "mediaIndex": 0,
@@ -3376,67 +3432,5 @@
       }
     ],
     "thumbhash": "6SgGFQKFiJ94h2dIeHU5uImAgAgH"
-  },
-  {
-    "gridId": "2124563691471319185:1",
-    "tweetId": "2124563691471319185",
-    "mediaIndex": 1,
-    "mediaType": "photo",
-    "thumbUrl": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc.jpg?v=f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc",
-    "fullUrl": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc.jpg?v=f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc",
-    "width": 1366,
-    "height": 2048,
-    "aspectRatio": 0.6669921875,
-    "imageRenditions": [
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w240-4dd216ddae8f6740b3f2db8f237ea9f217fd17d307d7f946c699d1ca58766bf3.avif?v=4dd216ddae8f6740b3f2db8f237ea9f217fd17d307d7f946c699d1ca58766bf3",
-        "width": 240,
-        "height": 360,
-        "bytes": 5290,
-        "digest": "4dd216ddae8f6740b3f2db8f237ea9f217fd17d307d7f946c699d1ca58766bf3",
-        "contentType": "image/avif"
-      },
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w320-2ed6ac21964baa9455111e880b9f120654fbf53ffeaf504d502d5f6fa503edf5.avif?v=2ed6ac21964baa9455111e880b9f120654fbf53ffeaf504d502d5f6fa503edf5",
-        "width": 320,
-        "height": 480,
-        "bytes": 8602,
-        "digest": "2ed6ac21964baa9455111e880b9f120654fbf53ffeaf504d502d5f6fa503edf5",
-        "contentType": "image/avif"
-      },
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w480-723fdcb734bc1e9ab715eb34864cc7bcdd0362c950ea8b40ee8a3d9f6a7b2620.avif?v=723fdcb734bc1e9ab715eb34864cc7bcdd0362c950ea8b40ee8a3d9f6a7b2620",
-        "width": 480,
-        "height": 720,
-        "bytes": 15851,
-        "digest": "723fdcb734bc1e9ab715eb34864cc7bcdd0362c950ea8b40ee8a3d9f6a7b2620",
-        "contentType": "image/avif"
-      },
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w680-b3fb22a4849e0fccf43529a537bf08eb7de875f59c5689b130973d85b11f021b.avif?v=b3fb22a4849e0fccf43529a537bf08eb7de875f59c5689b130973d85b11f021b",
-        "width": 680,
-        "height": 1020,
-        "bytes": 27550,
-        "digest": "b3fb22a4849e0fccf43529a537bf08eb7de875f59c5689b130973d85b11f021b",
-        "contentType": "image/avif"
-      },
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w1280-feeddcdb6b37aa4ab6e76fd86b9b46d6116ed000145a8979500b3a9431038770.avif?v=feeddcdb6b37aa4ab6e76fd86b9b46d6116ed000145a8979500b3a9431038770",
-        "width": 1280,
-        "height": 1919,
-        "bytes": 74238,
-        "digest": "feeddcdb6b37aa4ab6e76fd86b9b46d6116ed000145a8979500b3a9431038770",
-        "contentType": "image/avif"
-      },
-      {
-        "url": "https://tbmedia.corychainsman.com/pbs/media/HXv3aj4WMAAus7E/objects/f82465c5445752b42e0ba90da4612a7456d67a5454896fd3c9ab59cc25ffb0cc/renditions/v2/w1366-09b53d492e09129e562d05c8158ad0169407ff6c01d2578b0f572ea5ad01d92e.avif?v=09b53d492e09129e562d05c8158ad0169407ff6c01d2578b0f572ea5ad01d92e",
-        "width": 1366,
-        "height": 2048,
-        "bytes": 86956,
-        "digest": "09b53d492e09129e562d05c8158ad0169407ff6c01d2578b0f572ea5ad01d92e",
-        "contentType": "image/avif"
-      }
-    ],
-    "thumbhash": "LjkGJQa7lYd4+EapZ3eIWFZ4YIQH"
   }
 ]
