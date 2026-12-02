@@ -1,5 +1,61 @@
 [
   {
+    "gridId": "2127812013065691228:0",
+    "tweetId": "2127812013065691228",
+    "mediaIndex": 0,
+    "mediaType": "video",
+    "thumbUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c.jpg?v=6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c",
+    "fullUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2127811025344835584/vid/avc1/2012x1440/Slu6O3jFnJUXj1WE.mp4?v=a924aa08e893aa3241f259adf25cd0d77802ce056fabc012d5ea36d736db8f53",
+    "posterUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c.jpg?v=6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c",
+    "width": 2012,
+    "height": 1440,
+    "aspectRatio": 1.3972222222222221,
+    "imageRenditions": [
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c/renditions/v2/w240-f12245ebdd40a1cb8a2ed5d1c9d2533411e1302504f8b70a04cf4fdbd20fb2e2.avif?v=f12245ebdd40a1cb8a2ed5d1c9d2533411e1302504f8b70a04cf4fdbd20fb2e2",
+        "width": 240,
+        "height": 171,
+        "bytes": 3204,
+        "digest": "f12245ebdd40a1cb8a2ed5d1c9d2533411e1302504f8b70a04cf4fdbd20fb2e2",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c/renditions/v2/w320-7374376af842883e98d4e1516693ab48efeb62fc5a9b2deab8856ccb6f4840fe.avif?v=7374376af842883e98d4e1516693ab48efeb62fc5a9b2deab8856ccb6f4840fe",
+        "width": 320,
+        "height": 229,
+        "bytes": 4846,
+        "digest": "7374376af842883e98d4e1516693ab48efeb62fc5a9b2deab8856ccb6f4840fe",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c/renditions/v2/w480-55bde58120f256857e8f20cf23f39a7d910c345013db9a5f8563fc12d1fe5545.avif?v=55bde58120f256857e8f20cf23f39a7d910c345013db9a5f8563fc12d1fe5545",
+        "width": 480,
+        "height": 344,
+        "bytes": 8463,
+        "digest": "55bde58120f256857e8f20cf23f39a7d910c345013db9a5f8563fc12d1fe5545",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c/renditions/v2/w680-f463824eb110c804ae81416a015fef3b2821295a4090bbc97e62fe957d71a5f4.avif?v=f463824eb110c804ae81416a015fef3b2821295a4090bbc97e62fe957d71a5f4",
+        "width": 680,
+        "height": 487,
+        "bytes": 13852,
+        "digest": "f463824eb110c804ae81416a015fef3b2821295a4090bbc97e62fe957d71a5f4",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2127811025344835584/img/Rc3RczeMmHql9Xkp/objects/6378589145340bdfd03dad3c450f5445b84b272791168ccd6ee83d8c21c2038c/renditions/v2/w1200-6fc435f7ba1f55ed1f45d0b52bc3039522ae70c8b5ad9164222ce1f1971e1997.avif?v=6fc435f7ba1f55ed1f45d0b52bc3039522ae70c8b5ad9164222ce1f1971e1997",
+        "width": 1200,
+        "height": 859,
+        "bytes": 30735,
+        "digest": "6fc435f7ba1f55ed1f45d0b52bc3039522ae70c8b5ad9164222ce1f1971e1997",
+        "contentType": "image/avif"
+      }
+    ],
+    "thumbhash": "qUoGDYIINoh6h4d4dWt4dglVgHBI",
+    "previewUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2127811025344835584/vid/avc1/2012x1440/Slu6O3jFnJUXj1WE/preview.mp4"
+  },
+  {
     "gridId": "2127759775127716287:0",
     "tweetId": "2127759775127716287",
     "mediaIndex": 0,
