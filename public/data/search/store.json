@@ -1,5 +1,15 @@
 [
   {
+    "id": "2127836187067052230",
+    "text": "When do randomly placed pixels take on meaning?\n\nI built GenoPix to evolve 1-bit objects, fonts, and abstract ideas out of pure noise, with zero image generation.\n\nProcedural code mutates the pixels, then Gemini Decision 1 picks which version looks most meaningful. https://t.co/0trGnMr0KC",
+    "quotedText": "",
+    "articleTitle": "",
+    "articleText": "",
+    "authorName": "Dan Motzenbecker",
+    "authorHandle": "dcmotz",
+    "folderNames": "🖼️ Inspo"
+  },
+  {
     "id": "2128218956666167421",
     "text": "was experimenting with this a few months ago. it works, but you do lose a little bit of \"impact\" that you might get from an effect that is hand crafted. can be taxing on performance if you have multiple drivers in a race, but I have some optimizations built in with voxels merging together if they overlap.",
     "quotedText": "@TruestoryStd Is there any way to turn these into interactive smoke trails from a vehicle for instance?",
