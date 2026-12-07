@@ -1,17 +1,13 @@
 {
-  "buildId": "2026-12-06T00-05-56.573Z",
-  "builtAt": "2026-12-06T00:05:56.573Z",
-  "tweetCount": 2420,
-  "gridItemCountOne": 2420,
-  "gridItemCountAll": 4884,
+  "buildId": "2026-12-07T05-04-24.028Z",
+  "builtAt": "2026-12-07T05:04:24.028Z",
+  "tweetCount": 20,
+  "gridItemCountOne": 20,
+  "gridItemCountAll": 62,
   "chunkSize": 500,
   "files": {
     "docs": [
-      "tweets/docs-0001.json",
-      "tweets/docs-0002.json",
-      "tweets/docs-0003.json",
-      "tweets/docs-0004.json",
-      "tweets/docs-0005.json"
+      "tweets/docs-0001.json"
     ],
     "gridOne": "grid/one.json",
     "gridAll": "grid/all.json",
