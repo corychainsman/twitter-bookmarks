@@ -1,5 +1,90 @@
 [
   {
+    "id": "1893131414914121825",
+    "sortIndex": "431",
+    "postedAt": "Sat Feb 22 02:51:16 +0000 2025",
+    "url": "https://x.com/verse_/status/1893131414914121825",
+    "text": "this viz for gradient descent with momentum is still one of my favourite examples of using an interactive component to explain an idea https://t.co/TLcmpFV4hw",
+    "authorName": "ab",
+    "authorHandle": "verse_",
+    "folderNames": [
+      "🖼️ Inspo"
+    ],
+    "likes": 323,
+    "replies": 5,
+    "reposts": 13,
+    "media": [
+      {
+        "type": "video",
+        "thumbUrl": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8.jpg?v=71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8",
+        "fullUrl": "https://tbmedia.corychainsman.com/vid/ext_tw_video/1893129677830549504/pu/vid/avc1/1318x720/ij4v8_WAihUaobZc.mp4",
+        "posterUrl": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8.jpg?v=71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8",
+        "width": 2556,
+        "height": 1396,
+        "aspectRatio": 1.830945558739255,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/ext_tw_video/1893129677830549504/pu/vid/avc1/1318x720/ij4v8_WAihUaobZc.mp4?tag=12",
+            "bitrate": 2176000
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/1893129677830549504/pu/vid/avc1/658x360/PnTACD97OXeF7ugw.mp4?tag=12",
+            "bitrate": 832000
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/1893129677830549504/pu/vid/avc1/494x270/bJO2YzVi3OgEtJ7S.mp4?tag=12",
+            "bitrate": 256000
+          }
+        ],
+        "imageRenditions": [
+          {
+            "url": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8/renditions/v2/w240-20955f669f16b91eb9004bd135fa0856a2802e185edb9e1b6fce5f2a02841202.avif?v=20955f669f16b91eb9004bd135fa0856a2802e185edb9e1b6fce5f2a02841202",
+            "width": 240,
+            "height": 131,
+            "bytes": 2545,
+            "digest": "20955f669f16b91eb9004bd135fa0856a2802e185edb9e1b6fce5f2a02841202",
+            "contentType": "image/avif"
+          },
+          {
+            "url": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8/renditions/v2/w320-b7e7f1b122726c60263ba896b66f257cfbae9c23a1c4c82207361ee8e8b26b97.avif?v=b7e7f1b122726c60263ba896b66f257cfbae9c23a1c4c82207361ee8e8b26b97",
+            "width": 320,
+            "height": 175,
+            "bytes": 3907,
+            "digest": "b7e7f1b122726c60263ba896b66f257cfbae9c23a1c4c82207361ee8e8b26b97",
+            "contentType": "image/avif"
+          },
+          {
+            "url": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8/renditions/v2/w480-426aeea96c0622fc376a435b1b0446881f9f042b7ca342f8f8d5a625d71f87af.avif?v=426aeea96c0622fc376a435b1b0446881f9f042b7ca342f8f8d5a625d71f87af",
+            "width": 480,
+            "height": 262,
+            "bytes": 7439,
+            "digest": "426aeea96c0622fc376a435b1b0446881f9f042b7ca342f8f8d5a625d71f87af",
+            "contentType": "image/avif"
+          },
+          {
+            "url": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8/renditions/v2/w680-ef29225691d77bc6c64008367d2c291949e8d1848abcc69470a1cd4f9d447fc7.avif?v=ef29225691d77bc6c64008367d2c291949e8d1848abcc69470a1cd4f9d447fc7",
+            "width": 680,
+            "height": 372,
+            "bytes": 13045,
+            "digest": "ef29225691d77bc6c64008367d2c291949e8d1848abcc69470a1cd4f9d447fc7",
+            "contentType": "image/avif"
+          },
+          {
+            "url": "https://tbmedia.corychainsman.com/pbs/ext_tw_video_thumb/1893129677830549504/pu/img/iBGlbd1Eb8hH_PM_/objects/71dcff8773315cf1eb7d0aed846c7f9ff789d65915c292601a3209b4b41b06d8/renditions/v2/w1200-7ecc10e0fed5485cce3e189c17d3114012b85d6466c80aae2d8173ed2a467903.avif?v=7ecc10e0fed5485cce3e189c17d3114012b85d6466c80aae2d8173ed2a467903",
+            "width": 1200,
+            "height": 656,
+            "bytes": 32397,
+            "digest": "7ecc10e0fed5485cce3e189c17d3114012b85d6466c80aae2d8173ed2a467903",
+            "contentType": "image/avif"
+          }
+        ],
+        "originUrl": "https://video.twimg.com/ext_tw_video/1893129677830549504/pu/vid/avc1/1318x720/ij4v8_WAihUaobZc.mp4?tag=12"
+      }
+    ],
+    "representativeMediaIndex": 0,
+    "representativeMotionMediaIndex": 0
+  },
+  {
     "id": "1893664283101102535",
     "sortIndex": "430",
     "postedAt": "Sun Feb 23 14:08:42 +0000 2025",
