@@ -1,5 +1,61 @@
 [
   {
+    "gridId": "2133993945567048058:0",
+    "tweetId": "2133993945567048058",
+    "mediaIndex": 0,
+    "mediaType": "video",
+    "thumbUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b.jpg?v=cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b",
+    "fullUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2133990382723608576/vid/avc1/1024x896/P6kvyI_nmvIm36Aa.mp4?v=eb770ec696b2694c58526eb35220fcaac61f13666fe9b1d06718e11489e89460",
+    "posterUrl": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b.jpg?v=cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b",
+    "width": 1024,
+    "height": 896,
+    "aspectRatio": 1.1428571428571428,
+    "imageRenditions": [
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b/renditions/v2/w240-060bd2027d2189154894aa0f1862402f6a6556a0fe5e39306827acace51762de.avif?v=060bd2027d2189154894aa0f1862402f6a6556a0fe5e39306827acace51762de",
+        "width": 240,
+        "height": 210,
+        "bytes": 8333,
+        "digest": "060bd2027d2189154894aa0f1862402f6a6556a0fe5e39306827acace51762de",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b/renditions/v2/w320-7fea275af410ad242cd662f7406a7c700abed8275634180941951a03a39e4587.avif?v=7fea275af410ad242cd662f7406a7c700abed8275634180941951a03a39e4587",
+        "width": 320,
+        "height": 280,
+        "bytes": 12670,
+        "digest": "7fea275af410ad242cd662f7406a7c700abed8275634180941951a03a39e4587",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b/renditions/v2/w480-6d8432f56d3e51cb9f0d0eac925f57d3dd9192f6072cbf83d0c6a1705bea1149.avif?v=6d8432f56d3e51cb9f0d0eac925f57d3dd9192f6072cbf83d0c6a1705bea1149",
+        "width": 480,
+        "height": 420,
+        "bytes": 22465,
+        "digest": "6d8432f56d3e51cb9f0d0eac925f57d3dd9192f6072cbf83d0c6a1705bea1149",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b/renditions/v2/w680-07fe2aee56dcdf9da5c1e90af1e6e8a8564afa80f12b308980b1b3813bd8d271.avif?v=07fe2aee56dcdf9da5c1e90af1e6e8a8564afa80f12b308980b1b3813bd8d271",
+        "width": 680,
+        "height": 595,
+        "bytes": 33501,
+        "digest": "07fe2aee56dcdf9da5c1e90af1e6e8a8564afa80f12b308980b1b3813bd8d271",
+        "contentType": "image/avif"
+      },
+      {
+        "url": "https://tbmedia.corychainsman.com/pbs/amplify_video_thumb/2133990382723608576/img/wtxGaJIn2q2L2c4_/objects/cb4bd63907c52ce77c77d10257570cca7a3186a6a563b8219676dcabac6a2d0b/renditions/v2/w1024-bf7eff1d637f017facfffbf6d159158b9d6f5a81acb31eb787b8ea893a9bb1a1.avif?v=bf7eff1d637f017facfffbf6d159158b9d6f5a81acb31eb787b8ea893a9bb1a1",
+        "width": 1024,
+        "height": 896,
+        "bytes": 37404,
+        "digest": "bf7eff1d637f017facfffbf6d159158b9d6f5a81acb31eb787b8ea893a9bb1a1",
+        "contentType": "image/avif"
+      }
+    ],
+    "thumbhash": "ppkNRo5nRodzh4h/iJiHZWqHlnBDN/Y=",
+    "previewUrl": "https://tbmedia.corychainsman.com/vid/amplify_video/2133990382723608576/vid/avc1/1024x896/P6kvyI_nmvIm36Aa/preview.mp4"
+  },
+  {
     "gridId": "2133764291446943951:0",
     "tweetId": "2133764291446943951",
     "mediaIndex": 0,
